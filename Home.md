@@ -7,7 +7,7 @@ Ok, you already mastered this level. Otherwise you would not read this page.
 ## Level 1: Buying a ESP8266
 
 First you have to decide **which model** you want. The different packages are named like "ESP-NN". 
-* The ESP-01 has only a quite limited number of pins but it is the cheapest and can be easily connected because it uses the 2.54mm raster.
+* The ESP-01 has only quite a limited number of pins but it is the cheapest and can be easily connected because it uses the 2.54mm raster.
 * The ESP-07 has lots of outputs, has a connector for an external antenna and is equipped with an internal ceramic antenna. It const a few cents more than ESP-01 and comes with a 2mm raster. This is my favorite model. There are adapters for 2.54mm
 
 Next choose your source. You can buy from
