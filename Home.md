@@ -19,7 +19,7 @@ http://www.ebay.de/itm/USB-to-RS232-Serial-TTL-PL2303-USB-UART-Board-PL-2303HX-M
 
 ## Level 2: Flashing
 
-The ESP8266 comes with software that makes a wifi modem using AT style commands. It is much easier to use my using the lua language. To make this possible you have to flash another firmware.
+The ESP8266 comes with software that makes a wifi modem using AT style commands. It is much easier to use by using the lua language. To make this possible you have to flash another firmware.
 * Download flasher:
     git clone https://github.com/nodemcu/nodemcu-flasher.git
 Start ESP8266Flasher.exe in Win64/Release
