@@ -14,7 +14,7 @@ Next choose your source. You can buy from
 * ebay: Search for ESP-07 and have a close look where it comes from
 * aliexpress: Search for ESP-07 and expect to get it in your hand 6 weeks later
 
-To flash your ESP8266 you probably need a USB to serial converter. Anothe benefit of such a device is that it generates the 3.3V you need as power supply. I tried different models. The one that works looks like this:
+To flash your ESP8266 you probably need a USB to serial converter. Another benefit of such a device is that it generates the 3.3V you need as power supply. I tried different models. The one that works looks like this:
 http://www.ebay.de/itm/USB-to-RS232-Serial-TTL-PL2303-USB-UART-Board-PL-2303HX-Module-Konverter-Arduino-/111536128506?pt=LH_DefaultDomain_77&hash=item19f81241fa
 
 ## Level 2: Flashing
