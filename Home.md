@@ -29,6 +29,7 @@ Connect
 * Serial TXD --> ESP8266 RXD
 * Serial RXD --> ESP8266 TXD
 * ESP8266 CH_PD --> VCC
+* ESP8266 GPIO15 --> GND
 * ESP8266 GPIO0 --> GND (for programming)
 
 Connect and Flash
