@@ -1,5 +1,7 @@
 # Welcome to the Christoph Trautwein ESP8266 wiki!
 
+![2 digital output, 4 digital input, 1 analog input, 1 analog output](https://github.com/trautw/ESP8266/blob/master/2015-06-04%2021.58.15.jpg)
+
 ## Level 0: Getting interested in ESP8266
 
 Ok, you already mastered this level. Otherwise you would not read this page.
