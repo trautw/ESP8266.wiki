@@ -1,5 +1,28 @@
 Work in Progress:
 
+## MQTT Communication
+
+Home Automation Topics:
+  - sometopic/relay1/set
+  - sometopic/relay1/state
+
+ESP Topics:
+  - sometopic/575541/18-FE-34-08-C8-35/run
+  - sometopic/575541/18-FE-34-08-C8-35/state
+
+Messages:
+
+    sometopic/relay1/set ON
+    sometopic/575541/18-FE-34-08-C8-35/run { "action": [       "local pin = gpioid[5]",       "gpio.mode(pin,gpio.OUTPUT)",       "gpio.write(pin, gpio.HIGH)",       "return 'ON'" ] }
+    sometopic/575541/18-FE-34-08-C8-35/state ON
+    sometopic/relay1/state ON
+    
+    sometopic/relay1/set OFF
+    sometopic/575541/18-FE-34-08-C8-35/run { "action": [       "local pin = gpioid[5]",       "gpio.mode(pin,gpio.OUTPUT)",       "gpio.write(pin, gpio.LOW)",       "return 'OFF'" ] }
+    sometopic/575541/18-FE-34-08-C8-35/state OFF
+    sometopic/relay1/state OFF
+
+
 ## home-assistant
 Home automation user interface: https://home-assistant.io/
 
@@ -30,11 +53,11 @@ mqttwarn.ini
       'relay1_state' : [ 'sometopic/relay1/state' ],
     }
     
-    [somesubject/relay1/set]
+    [sometopic/relay1/set]
     targets = file:mylog, mqtt:relay1_set
     format  =  set_relay1()
 
-    [chtw.de/575541/18-FE-34-08-C8-35/state]
+    [sometopic/575541/18-FE-34-08-C8-35/state]
     targets = file:mylog, mqtt:relay1_state
 
 ctfuncs.py:
