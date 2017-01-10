@@ -1,0 +1,51 @@
+Work in Progress:
+
+## home-assistant
+
+config/configuration.yaml
+    switch 4:
+      platform: mqtt
+      name: "Relay1"
+      state_topic: "sometopic/relay1/state"
+      command_topic: "sometopic/relay1/set"
+      qos: 0
+      optimistic: false
+
+## mqttwarn
+
+mqttwarn.ini:
+    functions = 'ctfuncs'
+    
+    [config:mqtt]
+    hostname =  'test.mosquitto.org'
+    port =  1883
+    qos =  0
+    retain =  False
+    targets = {
+      'relay1_set'  : [ 'sometopic/575541/18-FE-34-08-C8-35/run' ],
+      'relay1_state' : [ 'sometopic/relay1/state' ],
+    }
+    
+    [somesubject/relay1/set]
+    targets = file:mylog, mqtt:relay1_set
+    format  =  set_relay1()
+
+ctfuncs.py:
+    def set_relay1(data):
+      payload = data.get('payload')
+      msg = "{ \"action\": [ \
+        \"return nil\" ] }"
+      if payload == 'ON':
+        msg = "{ \"action\": [ \
+          \"local pin = gpioid[5]\", \
+          \"gpio.mode(pin,gpio.OUTPUT)\", \
+          \"gpio.write(pin, gpio.HIGH)\", \
+          \"return 'ON'\" ] }"
+      if payload == 'OFF':
+        msg = "{ \"action\": [ \
+          \"local pin = gpioid[5]\", \
+          \"gpio.mode(pin,gpio.OUTPUT)\", \
+          \"gpio.write(pin, gpio.LOW)\", \
+          \"return 'OFF'\" ] }"
+      return msg
+
