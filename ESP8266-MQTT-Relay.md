@@ -3,6 +3,7 @@ Work in Progress:
 ## home-assistant
 
 config/configuration.yaml
+
     switch 4:
       platform: mqtt
       name: "Relay1"
@@ -13,7 +14,8 @@ config/configuration.yaml
 
 ## mqttwarn
 
-mqttwarn.ini:
+mqttwarn.ini
+
     functions = 'ctfuncs'
     
     [config:mqtt]
@@ -30,7 +32,11 @@ mqttwarn.ini:
     targets = file:mylog, mqtt:relay1_set
     format  =  set_relay1()
 
+    [chtw.de/575541/18-FE-34-08-C8-35/state]
+    targets = file:mylog, mqtt:relay1_state
+
 ctfuncs.py:
+
     def set_relay1(data):
       payload = data.get('payload')
       msg = "{ \"action\": [ \
