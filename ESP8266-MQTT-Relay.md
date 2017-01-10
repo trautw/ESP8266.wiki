@@ -1,6 +1,7 @@
 Work in Progress:
 
 ## home-assistant
+Home automation user interface: https://home-assistant.io/
 
 config/configuration.yaml
 
@@ -13,6 +14,7 @@ config/configuration.yaml
       optimistic: false
 
 ## mqttwarn
+Swiss knife for MQTT: https://github.com/jpmens/mqttwarn/wiki
 
 mqttwarn.ini
 
@@ -54,4 +56,8 @@ ctfuncs.py:
           \"gpio.write(pin, gpio.LOW)\", \
           \"return 'OFF'\" ] }"
       return msg
+
+## MQTT Command Execution
+
+## ASP8266 Relay
 
