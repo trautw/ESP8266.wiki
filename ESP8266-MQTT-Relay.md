@@ -8,8 +8,8 @@ config/configuration.yaml
     switch 4:
       platform: mqtt
       name: "Relay1"
-      state_topic: "sometopic/relay1/state"
       command_topic: "sometopic/relay1/set"
+      state_topic:   "sometopic/relay1/state"
       qos: 0
       optimistic: false
 
